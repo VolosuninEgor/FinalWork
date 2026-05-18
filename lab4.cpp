@@ -5,18 +5,18 @@
 int main()
 {
     
-    int A[10];
+    int A52[10];
     srand(time(NULL));
 
     //A
     for (int i = 0; i < 10; ++i)
     {
-        A[i] = rand();
+        A52[i] = rand();
     }
 
     for (int i = 0; i < 10; ++i)
     {
-        if (A[i] % 10 == 0) printf("%d %d\n", A[i], i);
+        if (A52[i] % 10 == 0) printf("%d %d\n", A52[i], i);
     }
 
     //B
