@@ -5,6 +5,7 @@
 int main()
 {
     
+    // comment
     int A52[10];
     srand(time(NULL));
 
@@ -29,6 +30,8 @@ int main()
             B[i][j] = rand() % 10;
         }
     }
+
+// comment
 
     int s1 = 0, s2 = 0, s3 = 0, s4 = 0, s5 = 0, s6 = 0;
 
